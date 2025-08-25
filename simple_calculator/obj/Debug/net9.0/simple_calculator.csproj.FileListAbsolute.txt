@@ -1,0 +1,14 @@
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\Csharp\simple_calculator\simple_calculator\bin\Debug\net9.0\simple_calculator.exe
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\Csharp\simple_calculator\simple_calculator\bin\Debug\net9.0\simple_calculator.deps.json
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\Csharp\simple_calculator\simple_calculator\bin\Debug\net9.0\simple_calculator.runtimeconfig.json
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\Csharp\simple_calculator\simple_calculator\bin\Debug\net9.0\simple_calculator.dll
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\Csharp\simple_calculator\simple_calculator\bin\Debug\net9.0\simple_calculator.pdb
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\Csharp\simple_calculator\simple_calculator\obj\Debug\net9.0\simple_calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\Csharp\simple_calculator\simple_calculator\obj\Debug\net9.0\simple_calculator.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\Csharp\simple_calculator\simple_calculator\obj\Debug\net9.0\simple_calculator.AssemblyInfo.cs
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\Csharp\simple_calculator\simple_calculator\obj\Debug\net9.0\simple_calculator.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\Csharp\simple_calculator\simple_calculator\obj\Debug\net9.0\simple_calculator.dll
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\Csharp\simple_calculator\simple_calculator\obj\Debug\net9.0\refint\simple_calculator.dll
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\Csharp\simple_calculator\simple_calculator\obj\Debug\net9.0\simple_calculator.pdb
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\Csharp\simple_calculator\simple_calculator\obj\Debug\net9.0\simple_calculator.genruntimeconfig.cache
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\Csharp\simple_calculator\simple_calculator\obj\Debug\net9.0\ref\simple_calculator.dll
